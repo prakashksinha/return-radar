@@ -9,17 +9,24 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/images/splash-icon.png",
+      "image": "./assets/images/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#F3FAF5"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "package": "com.yourcompany.returnradar",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Attach receipt photos to your returns.",
+        "NSCalendarsUsageDescription": "Add return deadlines to your calendar.",
+        "NSFaceIDUsageDescription": "Unlock Return Radar with Face ID."
+      }
     },
     "android": {
+      "package": "com.yourcompany.returnradar",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#F3FAF5"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
@@ -32,8 +39,17 @@
     "plugins": [
       "expo-router"
     ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "597374f6-f30b-4ba2-9ae1-14d4b5722bad"
+      }
     }
   }
 }
